@@ -16,7 +16,7 @@ from werkzeug.utils import secure_filename
 # ============================================================
 APP_SECRET = "your-secret-key-here-change-in-production"
 ADMIN_USERNAME = "ULTRAVPS"
-ADMIN_PASSWORD = "BABAJI"
+ADMIN_PASSWORD = "ZZYY88"
 DB_PATH = "panel.db"
 PID_FILE = "bot.pid"
 LOG_FILE = "bot.log"
